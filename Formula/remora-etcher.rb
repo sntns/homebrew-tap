@@ -1,25 +1,25 @@
 class RemoraEtcher < Formula
   desc "Standalone provisioning and flashing tool for Remora devices"
   homepage "https://github.com/sntns/remora-companion"
-  version "0.25.4"
+  version "0.26.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.25.4/remora-etcher-aarch64-apple-darwin.tar.xz"
-      sha256 "de0377acc537083f13288207500fffdcf75966ba0c44769ea1302ea2da3f5a71"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.26.0/remora-etcher-aarch64-apple-darwin.tar.xz"
+      sha256 "55d360294a326f2030d11b80e05ac89336ce621e11643bfb9960d24b9100d926"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.25.4/remora-etcher-x86_64-apple-darwin.tar.xz"
-      sha256 "243efe0c6e6e4b5f7893ac3b01fe3533e4c83e5084b5f102843e25a7f4c21079"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.26.0/remora-etcher-x86_64-apple-darwin.tar.xz"
+      sha256 "15e86f218d15347356d0d9eb2b756ff0f81ae41fbdf62904cde48a9677780b93"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.25.4/remora-etcher-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "97d8a5d0d3267555bdbb82f84be57e87bbb84b2ca697955cb9a61a2ec8aa377a"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.26.0/remora-etcher-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "03ca54cbb82dc9fbb306e8dda5f63305e27f34b827f2024e5fae8311d20a4ab1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.25.4/remora-etcher-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "31b3802247e19b1046c6ed09f8d0271504504bd577441e581cfef9d1f8f8cdd9"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.26.0/remora-etcher-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "9359dac2a3cf7bae9a5229235eca0addabe263fac51e5ae133e30aebb7c94944"
     end
   end
   license "Apache-2.0"
