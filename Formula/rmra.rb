@@ -1,25 +1,25 @@
 class Rmra < Formula
   desc "Remora operator CLI: log in to sntns-platform and reach your devices through the remora channel"
   homepage "https://github.com/sntns/remora-companion"
-  version "0.27.0"
+  version "0.27.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.27.0/rmra-aarch64-apple-darwin.tar.xz"
-      sha256 "bb00a63a07e07473860779deb69d06332b5f3bc490809f6fd7e05445f5522b8f"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.27.1/rmra-aarch64-apple-darwin.tar.xz"
+      sha256 "947ca4a299ee13adfc68aa603f8b023d31e098e4fa4b07fdfff253cf44ae7baa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.27.0/rmra-x86_64-apple-darwin.tar.xz"
-      sha256 "27d658a34d49b04d0daaa219e327d72adf88ed74ae336ad823347c829b1f123e"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.27.1/rmra-x86_64-apple-darwin.tar.xz"
+      sha256 "b1028b99f38f5351bc61fa31e334354bd6b65090da6071e65804fb6ab8d22586"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.27.0/rmra-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "3d8575e4f0034ed30ec55b71710783a120cbc336bc3ae75b8a03a114d2b17089"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.27.1/rmra-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "cd5f86e343635339e3f48e09698583c4bedca774a3d267a4d38dbb3c2a0d9b48"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sntns/remora-companion/releases/download/v0.27.0/rmra-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "9dd8a334ce94a2d381eed215c2ac941b493e22571344054d2d8f50c3a70256b8"
+      url "https://github.com/sntns/remora-companion/releases/download/v0.27.1/rmra-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "bc4de7e7fdaeaa5d38d069c990b481031820be7b70edd9a7038f2b95874f2d55"
     end
   end
   license "Apache-2.0"
