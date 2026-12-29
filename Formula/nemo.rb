@@ -5,21 +5,21 @@
 class Nemo < Formula
   desc "Deploy applications of containers onto Docker, with Compose or Swarm, as CNAB bundles"
   homepage "https://github.com/sntns/nemo"
-  version "0.23.2"
+  version "0.23.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sntns/nemo/releases/download/v0.23.2/nemo_0.23.2_darwin_amd64.tar.gz"
-      sha256 "c31e7730cc63c640d383fe9f99ae001a81e6868ee0aa5ca8b92f48252c888e3a"
+      url "https://github.com/sntns/nemo/releases/download/v0.23.3/nemo_0.23.3_darwin_amd64.tar.gz"
+      sha256 "a032997c8628cd4888cd24ccfb7fd5139f646f7cb9fdbd70220d15d9ccaa3b23"
 
       define_method(:install) do
         bin.install "nemo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sntns/nemo/releases/download/v0.23.2/nemo_0.23.2_darwin_arm64.tar.gz"
-      sha256 "179cf900daba25ca95673e93342bd64ee4551a68543b2f92ca856e50c25b8cfe"
+      url "https://github.com/sntns/nemo/releases/download/v0.23.3/nemo_0.23.3_darwin_arm64.tar.gz"
+      sha256 "981381696ec1960fd498406072f30b63953357dd7d579a903720b4cc812a5e0c"
 
       define_method(:install) do
         bin.install "nemo"
@@ -29,15 +29,15 @@ class Nemo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sntns/nemo/releases/download/v0.23.2/nemo_0.23.2_linux_amd64.tar.gz"
-      sha256 "caaed528f44483075408e8c571dba5b3e8e2db285b93eb1f792ae2b610a3d399"
+      url "https://github.com/sntns/nemo/releases/download/v0.23.3/nemo_0.23.3_linux_amd64.tar.gz"
+      sha256 "a5051b353985f66e61d796547977035ac57ccfe068c58a36c4cd712795a57747"
       define_method(:install) do
         bin.install "nemo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sntns/nemo/releases/download/v0.23.2/nemo_0.23.2_linux_arm64.tar.gz"
-      sha256 "21a011f3accb482e44ad899d518d6ace6a800f02ba24b9b1350b4fedb7e7fbcf"
+      url "https://github.com/sntns/nemo/releases/download/v0.23.3/nemo_0.23.3_linux_arm64.tar.gz"
+      sha256 "0f36b5f0dc9ff3dfa52c7e56c2769255493ca65ae67c854a950afebb8caae816"
       define_method(:install) do
         bin.install "nemo"
       end
